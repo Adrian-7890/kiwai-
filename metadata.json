@@ -1,0 +1,8 @@
+{
+  "name": "Kwai 2 - Social Video",
+  "description": "Una experiencia definitiva de videos cortos. Conecta, crea y comparte tus momentos con Kwai 2.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
